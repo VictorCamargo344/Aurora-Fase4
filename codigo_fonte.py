@@ -12,7 +12,7 @@
 #    - Victor de Camargo Gomes
 #    - Pietra Fanticelli
 #    - Rafael Goncalves de Souza Pereira
-#
+#    - Ellen Kauane Rodrigues Alves
 #  Regra tecnica: SOMENTE biblioteca padrao (sem pandas, numpy, networkx...)
 # =============================================================================
 
