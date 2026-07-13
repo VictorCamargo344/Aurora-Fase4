@@ -100,3 +100,4 @@ https://youtu.be/0u063NfeoAo
 - Victor de Camargo Gomes
 - Pietra Fanticelli
 - Rafael Gonçalves de Souza Pereira
+- Ellen Kauane Rodrigues Alves
